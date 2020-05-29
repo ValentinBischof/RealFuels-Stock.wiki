@@ -21,9 +21,10 @@ Here's a quick run down on the most used fuel combinations
 All Engines in RealFuels-Stock have limited "restarts" (ignitions), you will have to have a look which engines have enough ignitions for your mission to complete.
 
 ## Ullage
-As soon as you turn off your engines the fuel in your tanks aren't under acceleration anymore, that means that your fuel in your tanks are now freely floating around in your tank and eventually move away from your engine, and it ends up "sucking" gas into your engines instead of your fuel.
+As soon as you turn off your engines the fuel in your tanks aren't under acceleration anymore, that means that your propellant in your tanks are now freely floating around and eventually move away from your engine, and it ends up "sucking" gas into your engines instead of your propellant.
 The solution for this is having a small acceleration burst before engine startup, so that the fuel can settle down the tank. For these small acceleration bursts you can use either ullage motors (small SRBs, higher thrust than RCS, primarily used in atmosphere where you will need a bigger acceleration burst) or RCS thrusters.
 
+Pressure-Fed Engines are excluded from this effect, they pressurize the propellant tanks to force the fuel to the engine combustion chamber.
 
 
 
