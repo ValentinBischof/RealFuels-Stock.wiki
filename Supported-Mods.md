@@ -11,6 +11,7 @@ As of right now following Mods got updated/new configs for RealFuels-Stock
 * Bluedog Design Bureau 1.6.2 **_by BDB Team_** (not included in download, can be found here: [BD_Extras/RealFuels-Dev](https://github.com/CobaltWolf/Bluedog-Design-Bureau/tree/master/BD_Extras%20(No%20Warranty)/RealFuels-Dev))
 * Cryogenic Engines
 * SDHI
+* Shuttle Orbiter Construction Kit
 
 A list of mods I would like to support in the future can be found here: *placeholder*
 
