@@ -15,7 +15,7 @@ As of right now following Mods got updated/new configs for RealFuels-Stock
 * reDIRECT
 
 ### Rework
-Configs that are included in the download ([000_NeedsRework](https://github.com/ValiZockt/RealFuels-Stock/tree/master/GameData/RealFuels-Stock/000_NeedsRework)),but need to be revised/reworked (can still be used)
+Configs that are included in the download ([000_NeedsRework](https://github.com/ValiZockt/RealFuels-Stock/tree/master/GameData/RealFuels-Stock/000_NeedsRework)), but need to be revised/reworked (can still be used)
 * AJE
 * KWRocketry
 * NFPropulsion
