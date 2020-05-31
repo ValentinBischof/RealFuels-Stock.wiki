@@ -14,6 +14,17 @@ As of right now following Mods got updated/new configs for RealFuels-Stock
 * Shuttle Orbiter Construction Kit
 * reDIRECT
 
+### Rework
+Configs that are included in the download ([000_NeedsRework](https://github.com/ValiZockt/RealFuels-Stock/tree/master/GameData/RealFuels-Stock/000_NeedsRework)), but needs update to work with the latest version (can still be used)
+* AJE
+* KWRocketry
+* NFPropulsion
+* NovaPunch
+* ProbesPlus
+* RLA
+* RetroFuture
+* SXT
+
 A list of mods I would like to support in the future can be found here: *placeholder*
 
 ### Legacy/Deprecated
