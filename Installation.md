@@ -3,6 +3,8 @@
     * _The Dependencies Community Resource Pack, SolverEngines & ModuleManager should all be packed inside the RealFuels download_
 2. Download the latest RealFuels-Stock Version ([GitHub](https://github.com/ValiZockt/RealFuels-Stock/releases) | SpaceDock) and put the contents - the "RealFuels-Stock" Folder - into your `Kerbal Space Program/GameData` Folder 
 
+**NOTE:** If you play with Stock Scale, go to `Kerbal Space Program/GameData/RealFuels/RealSettings.cfg` and set `useRealisticMass` to false, if you play with JNSQ (or everything bigger than 2.5x the size of Kerbin) leave the setting as it is. 
+
 ## RealPlume
 RealFuels-Stock has fully RealPlume support. All Configs are directly included into the RealFuels-Stock download.
 1. Download the [latest RealPlume Version](https://github.com/KSP-RO/RealPlume/releases) **(not RealPlume-Stock!)**
