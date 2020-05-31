@@ -1,0 +1,13 @@
+## RealFuels & RealFuels-Stock 
+1. Download the [latest RealFuels Version](https://github.com/NathanKell/ModularFuelSystem/releases/tag/rf-v12.8.4.1) and put the contents into your `Kerbal Space Program/GameData` Folder 
+    * _The Dependencies Community Resource Pack, SolverEngines & ModuleManager should all be packed inside the RealFuels download_
+2. Download the latest RealFuels-Stock Version ([GitHub](https://github.com/ValiZockt/RealFuels-Stock/releases) | SpaceDock) and put the contents - the "RealFuels-Stock" Folder - into your `Kerbal Space Program/GameData` Folder 
+
+## RealPlume
+RealFuels-Stock has fully RealPlume support. All Configs are directly included into the RealFuels-Stock download.
+1. Download the [latest RealPlume Version](https://github.com/KSP-RO/RealPlume/releases) **(not RealPlume-Stock!)**
+2. Download the latest SmokeScreen ([DirectLink](https://ksp.sarbian.com/jenkins/job/SmokeScreen/87/artifact/SmokeScreen-2.8.14.0.zip) | [Forum Thread](https://forum.kerbalspaceprogram.com/index.php?/topic/64987-18x-19x-smokescreen-2814-extended-fx-plugin-18-april-2020/))
+
+## Known Issues
+* 
+
