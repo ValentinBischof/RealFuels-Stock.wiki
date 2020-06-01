@@ -5,6 +5,8 @@
 
 **NOTE:** If you play with Stock Scale, go to `Kerbal Space Program/GameData/RealFuels/RealSettings.cfg` and set `useRealisticMass` to false, if you play with JNSQ (or everything bigger than 2.5x the size of Kerbin) leave the setting as it is. 
 
+If you're playing on 1.9.x RealFuels will give a "Incompatible Mod" Message, you can ignore that. I've tracked no issues yet.
+
 ## RealPlume
 RealFuels-Stock has fully RealPlume support and is required to run RF-Stock properly (read Known Issues). All Configs are directly included into the RealFuels-Stock download.
 1. Download the [latest RealPlume Version](https://github.com/KSP-RO/RealPlume/releases) **(not RealPlume-Stock!)**
