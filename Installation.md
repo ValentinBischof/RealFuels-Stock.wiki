@@ -1,5 +1,5 @@
 ## RealFuels & RealFuels-Stock 
-1. Download the [latest RealFuels Version](https://github.com/NathanKell/ModularFuelSystem/releases/tag/rf-v12.8.4.1) and put the contents into your `Kerbal Space Program/GameData` Folder 
+1. Download the [latest RealFuels Version](https://github.com/NathanKell/ModularFuelSystem/releases) and put the contents into your `Kerbal Space Program/GameData` Folder 
     * _The Dependencies Community Resource Pack, SolverEngines & ModuleManager should all be packed inside the RealFuels download_
 2. Download the latest RealFuels-Stock Version ([GitHub](https://github.com/ValiZockt/RealFuels-Stock/releases) | SpaceDock) and put the contents - the "RealFuels-Stock" Folder - into your `Kerbal Space Program/GameData` Folder 
 
