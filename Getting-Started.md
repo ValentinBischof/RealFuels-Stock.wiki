@@ -22,11 +22,4 @@ All Engines in RealFuels-Stock have limited "restarts" (ignitions), you will hav
 
 ## Ullage
 As soon as you turn off your engines the fuel in your tanks aren't under acceleration anymore, that means that your propellant in your tanks are now freely floating around and eventually move away from your engine, and it ends up "sucking" gas into your engines instead of your propellant.
-The solution for this is having a small acceleration burst before engine startup, so that the fuel can settle down the tank. For these small acceleration bursts you can use either ullage motors (small SRBs, higher thrust than RCS, primarily used in atmosphere where you will need a bigger acceleration burst) or RCS thrusters.
-
-Pressure-Fed Engines are excluded from this effect, they pressurize the propellant tanks to force the fuel to the engine combustion chamber.
-
-
-
-
-
+The solution for this is having a small acceleration burst before engine startup, so that the fuel can settle down the tank (at the aft bulkhead). For these small acceleration bursts you can use either ullage motors (small SRBs, higher thrust than RCS, primarily used in atmosphere where you will need a bigger acceleration burst), RCS thrusters or even use the rotation of your craft for your advantage. 
