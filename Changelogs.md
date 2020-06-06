@@ -9,16 +9,21 @@
 * TantaresLV
 
 ### **Updated Configs:**
-* Squad
+* Squad 
+
       * Plumes Configs
       * Fuel Configs
       * PR: Allow 2 ignitions for RE-I2 (@cartersm)
 * SquadExpansion
+
       * Plumes Configs
       * Fuel Configs
+
 * CryogenicEngines
+
       * Fuel Configs (Update to CryoEngines v1.0.0+)
 * NearFutureSpacecraft
+
       * Plumes Configs
       * Fuel Configs
 
