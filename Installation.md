@@ -2,8 +2,7 @@
 1. Download the [latest RealFuels Version](https://github.com/NathanKell/ModularFuelSystem/releases) and put the contents into your `Kerbal Space Program/GameData` Folder 
     * _The Dependencies Community Resource Pack, SolverEngines & ModuleManager should all be packed inside the RealFuels download_
 2. Download the latest RealFuels-Stock Version ([GitHub](https://github.com/ValiZockt/RealFuels-Stock/releases) | SpaceDock) and put the contents - the "RealFuels-Stock" Folder - into your `Kerbal Space Program/GameData` Folder 
-
-**NOTE:** If you play with Stock Scale, go to `Kerbal Space Program/GameData/RealFuels/RealSettings.cfg` and set `useRealisticMass` to false, if you play with JNSQ (or everything bigger than 2.5x the size of Kerbin) leave the setting as it is. 
+3. **(Optional, increased difficulty):** If you play with Stock Scale, go to `Kerbal Space Program/GameData/RealFuels/RealSettings.cfg` and set `useRealisticMass` to false, if you play with JNSQ (or everything bigger than 2.5x the size of Kerbin) leave the setting as it is. 
 
 If you're playing on 1.9.x RealFuels will give a "Incompatible Mod" Message, you can ignore that. I've tracked no issues yet.
 
