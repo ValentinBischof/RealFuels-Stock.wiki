@@ -1,5 +1,24 @@
+# Release Version: v4.1.0
+### **New:**
+* Kerbal Reusability Expansion
+* RealFuels Engines (Coxswain Engine)
+
+### **Updated Configs**
+* Squad
+
+    `*More Ignitions for KR-2L Rhino Engine (2-12)`
+* ReStock Plus
+
+    `*More Ignitions for KR10-A Corgi Engine (12) `
+
+### **Misc**
+* Add KSP Min & Max Version to .version file
+* Reduce ElectricCharge Utilization/Density to be inline with Stock Batteries
+
+
+
 # Release Version: v4.0.0
-### **New Supported Mods:**
+### **New:**
 * NearFutureLaunchVehicles
 * ReStock
 * ReStockPlus
