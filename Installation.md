@@ -12,5 +12,5 @@ RealFuels-Stock has fully RealPlume support and is required to run RF-Stock prop
 2. Download the latest SmokeScreen ([DirectLink](https://ksp.sarbian.com/jenkins/job/SmokeScreen/87/artifact/SmokeScreen-2.8.14.0.zip) | [Forum Thread](https://forum.kerbalspaceprogram.com/index.php?/topic/64987-18x-19x-smokescreen-2814-extended-fx-plugin-18-april-2020/))
 
 ## Known Issues
-* RealFuels uses a own Module for configuring engines, ModuleEngines gets replaced by ModulesEnginesRF as an result the Stock Plume gets "deleted". Install RealPlume until I have solved that problem.
+* RealFuels uses a own Module for configuring engines, ModuleEngines gets replaced by ModulesEnginesRF as an result the Stock Plume gets "deleted". Install RealPlume until that issue is solved.
 
