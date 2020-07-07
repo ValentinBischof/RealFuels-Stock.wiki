@@ -1,3 +1,34 @@
+# Release Version: v5.0.1
+### Misc
+* PR: Fix unbalanced brackets [(@7ranceaddic7: #1 )](https://github.com/ValiZockt/RealFuels-Stock/pull/1)
+
+# Release Version: v5.0.0
+### New
+* Include Parts from 1.10 Update
+### Updated
+* Fix too low mass on MK1-3 Pod
+* Rebalancing
+
+
+### Misc
+* Fix Near Future Launch Vehicles B9PartSwitch Tanks Warnings 
+* Basemass/Drymass now dependent on volume
+* Added Xenon Tank Conversion 
+
+# Release Version: v4.2.0
+### New
+* KK SpaceX Pack
+* Mk-33 Parts Pack
+* Provenance Aerospace
+
+### Updated
+* NearFutureSpacecraft: Add integrated Fuel Tank to OrbitalEngine-2.5m Engine
+* Squad: Add new KS-25 Engine Config Variant
+
+### Misc
+* Deleted No-RealPlume-Installed Patch (As suspected  there were some issues with it)  
+
+
 # Release Version: v4.1.0
 ### **New:**
 * Kerbal Reusability Expansion
