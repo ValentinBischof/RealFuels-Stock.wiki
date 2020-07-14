@@ -1,21 +1,49 @@
+
+
 ### New/Updated
 As of right now following Mods got updated/new configs for RealFuels-Stock
 
-* ReStock 
-* ReStock Plus
-* Near Future Launch Vehicles 
-* Near Future Spacecraft
-* Tantares
-* TantaresLV
-* Tundra Exploration **(WIP)**
-* Cryogenic Engines
-* SDHI
-* Shuttle Orbiter Construction Kit
-* reDIRECT
-* Kerbal Reusability Expansion 
-* KK SpaceX Pack
-* Mk-33 Parts Pack
-* Provenance Aerospace
+1. Part Mods: 
+
+Mod | RealFuels Config Status | RealPlume Config Status 
+----|-------------------------|-------------------------
+ReStock | Fully Supported | Fully Supported | 
+ReStock Plus | Fully Supported | Fully Supported | 
+Near Future Launch Vehicles | Fully Supported | Fully Supported | 
+Near Future Spacecraft | Fully Supported | Fully Supported | 
+Cryogenic Engines & Tanks | Fully Supported | Fully Supported | 
+Tantares | Fully Supported | Fully Supported | 
+TantaresLV | Fully Supported | Fully Supported | 
+TundraExploration | Work in Progress | Ships own configs | 
+Kerbal Reusabillity Expansion | Fully Supported | Fully Supported |
+SDHI | Fully Supported | Ships own configs | 
+Shuttle Orbiter Construction Kit | Fully Supported | Ships own configs | 
+reDIRECT | Fully Supported | Ships own configs |
+KK SpaceX Pack | Fully Supported | Fully Supported |
+Mk-33 Spacecraft Pack | Fully Supported | Ships own configs |
+Provenance Aerospace | Fully Supported | Ships own configs |
+
+2. Other:
+
+Mod | Status
+----|------
+Kerbalism | Supported, see [Known Issue #2](https://github.com/ValiZockt/RealFuels-Stock/wiki/Installation#known-issues)
+TAC Life Support | Fully Supported
+Procedural Parts | Fully Supported
+
+### Roadmap/To-Do List
+A list of mods I would like to support in the future.
+
+Mod | Status
+----|-------
+SSTULabs | DEV-branch, WIP
+Bluedog Design Bureau | WIP
+Knes | TBD 
+OPT | TBD 
+Cormorant Aeronology | TBD 
+Duna Direct | TBD 
+
+If you have any suggestion for mod support ideas, leave them in the forum thread. Feel free to contribute to this project, if you have any configs.
 
 ### Rework
 Configs that are included in the download ([000_NeedsRework](https://github.com/ValiZockt/RealFuels-Stock/tree/master/GameData/RealFuels-Stock/000_NeedsRework)), but need to be revised/reworked (can still be used)
@@ -27,7 +55,10 @@ Configs that are included in the download ([000_NeedsRework](https://github.com/
 * RetroFuture
 * SXT
 
-A list of mods I would like to support in the future can be found here: *placeholder*
+### NOT COMPATIBLE MODS:
+
+* SMURFF
+* RealPlume-Stock - All Plumes configs are already included into RealFuels-Stock download, huge thanks to Zorg.
 
 ### Legacy/Deprecated
 Following Mods have RealFuels-Stock configs, but won't get any further updates (and mostly are really outdated.)
