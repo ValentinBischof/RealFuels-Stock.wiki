@@ -19,6 +19,7 @@ Here's a quick run down on the most used fuel combinations
 
 ## Ignitions
 All Engines in RealFuels-Stock have limited "restarts" (ignitions), you will have to have a look which engines have enough ignitions for your mission to complete.
+To ignite an Engine, you need two things. The correct fuel types/ratio, with enough amount to run the engine and Electric Charge.
 
 ## Ullage
 As soon as you turn off your engines the fuel in your tanks aren't under acceleration anymore, that means that your propellant in your tanks are now freely floating around and eventually move away from your engine, and it ends up "sucking" gas into your engines instead of your propellant.
