@@ -14,7 +14,7 @@ I only integrated two Fuel Mixtures, yet (Kerolox + Hydrolox). More to come soon
 }
 ```
 
-This will creates a Hydrolox configuration (ModuleEnginesRF and ModuleEnginesConfigs) for a specified engine.
+This will creates a Hydrolox configuration (ModuleEnginesRF and ModuleEnginesConfigs) for a specified engine (<partname>) with 4 ignitions.
 
 ***
 
@@ -34,6 +34,7 @@ To add a second configuration for said engine, you may use the `engineAddition` 
   %engineAdditionIgnition = 1
 }
 ```
+This creates a fuel config with Hydrolox as its default fuel with 4 ignitions and a optional second Kerolox fuel mixture with one ignition.
 
 ***
 
