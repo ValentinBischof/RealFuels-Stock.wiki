@@ -11,7 +11,7 @@ ReStock | Fully Supported | Fully Supported |
 ReStock Plus | Fully Supported | Fully Supported | 
 Near Future Launch Vehicles | Fully Supported | Fully Supported | 
 Near Future Spacecraft | Fully Supported | Fully Supported | 
-Cryogenic Engines & Tanks | Fully Supported | Fully Supported | 
+Cryogenic Engines & Tanks | Fully Supported | Ships own configs | 
 Tantares | Fully Supported | Fully Supported | 
 TantaresLV | Fully Supported | Fully Supported | 
 TundraExploration | Work in Progress | Ships own configs | 
