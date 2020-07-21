@@ -37,7 +37,7 @@ A list of mods I would like to support in the future.
 Mod | Status
 ----|-------
 SSTULabs | DEV-branch, WIP
-Bluedog Design Bureau | WIP
+Bluedog Design Bureau | WIP, PR [#14](https://github.com/ValiZockt/RealFuels-Stock/pull/14) by @Bellabong
 Knes | TBD 
 OPT | TBD 
 Cormorant Aeronology | TBD 
