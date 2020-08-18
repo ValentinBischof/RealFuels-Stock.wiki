@@ -9,12 +9,14 @@ Mod | RealFuels Config Status | RealPlume Config Status
 ----|-------------------------|-------------------------
 ReStock | Fully Supported | Fully Supported | 
 ReStock Plus | Fully Supported | Fully Supported | 
+Bluedog Design Bureau (@Bellabong)| Up to DEV 1.7.0 | Ships own configs
 Near Future Launch Vehicles | Fully Supported | Fully Supported | 
 Near Future Spacecraft | Fully Supported | Fully Supported | 
 Cryogenic Engines & Tanks | Fully Supported | Ships own configs | 
 Tantares | Fully Supported | Fully Supported | 
 TantaresLV | Fully Supported | Fully Supported | 
 TundraExploration | Work in Progress | Ships own configs | 
+Kerbal Atomics (@TotallyNotHuman) | Fully Supported | Ships own configs |
 Kerbal Reusabillity Expansion | Fully Supported | Fully Supported |
 SDHI | Fully Supported | Ships own configs | 
 Shuttle Orbiter Construction Kit | Fully Supported | Ships own configs | 
@@ -37,7 +39,6 @@ A list of mods I would like to support in the future.
 Mod | Status
 ----|-------
 SSTULabs | DEV-branch, WIP
-Bluedog Design Bureau | WIP, PR [#14](https://github.com/ValiZockt/RealFuels-Stock/pull/14) by @Bellabong
 Knes | TBD 
 OPT | TBD 
 Cormorant Aeronology | TBD 
