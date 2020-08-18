@@ -1,3 +1,47 @@
+# Release Version: v5.1.0
+
+### New
+* Bluedog Design Bureau (@Bellabong, #14)
+* KerbalAtomics (@TotallyNotHuman #16)
+
+### Updated
+
+* Squad:
+
+```
+-Fix Vector (KS-25 Plume)
+-New auto-generating RCS configs for unconfigured Parts
+-Move RCS Pass to :FOR[RealFuels_StockEngines]
+-PR: RCS Rebalance (@TotallyNotHuman, #2 )
+-PR: Make LV-1(R) and O-10 pressure fed (@TotallyNotHuman #7)
+```
+ 
+* Restock Plus
+```
+-PR: Various Config fixes (Fuel Mixture inconsistencies, new Fuel Configs, Rebalancing) (@TotallyNotHuman, #2)
+-PR: RCS Configs (@TotallyNotHuman #2)
+```
+
+* Tantares/TantaresLV:
+```
+-PR: Fix Andromeda Engine typo (@Bellabong, #6)
+```
+
+* NearFutureSpacecraft:
+```
+-PR: Various fixes (Thrust & Mass Balancing) (@TotallyNotHuman, #9)
+```
+
+* NearFutureLaunchVehicles:
+```
+-PR: RCS LFO Configs (@TotallyNotHuman, #11)
+-PR: Fix Hydrolox Config on RD-701/704 (@TotallyNotHuman, #17)
+```
+Huge thank you to both @Bellabong & @TotallyNotHuman 
+
+
+
+
 # Release Version: v5.0.1
 ### Misc
 * PR: Fix unbalanced brackets [(@7ranceaddic7: #1 )](https://github.com/ValiZockt/RealFuels-Stock/pull/1)
