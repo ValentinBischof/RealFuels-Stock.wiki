@@ -8,7 +8,7 @@ Before playing RealFuels-Stock for the first time you should know:
 
 Instead of having only LiquidFuel and Oxidizer there are now plenty of fuels, all with different pros and cons.
 Here's a quick run down on the most used fuel combinations
-* Kerolox/LqdOxygen (K/LOx) - high thrust, low Isp,very few ignitions (mostly one), used primarily for Lifter Engines.
+* Kerosene/LqdOxygen (K/LOx) - high thrust, low Isp,very few ignitions (mostly one), used primarily for Lifter Engines.
 * LqdHydrogen/LqdOxygen (LH2/LOx) - low thrust, high Isp, lense dense, more ignitions than K/LOx, used for upper stage/orbital engine
 * LqdMethane/LqdOxygen (CH4/LOx) - mix between K/LOx and LH2/LOx
 * Aerozine50/NTO - Hypergolic Fuel, low thrust, high Isp, lots of ignitions, mostly used for orbital maneuvers due to high ignition count.
